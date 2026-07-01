@@ -1,0 +1,135 @@
+canonical_identifier: bkk:krp/KR6d0100/v1
+canonical_location: https://kanripo.org/bkk/KR6d0100/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 法華義記卷第三
+  identifiers:
+    alt_id:
+    - T85n2748
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2748.xml
+    old_id: T85n2748
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0100_000.yaml, hash: 'sha256:0fbd7c9612e086b99e145589ea00574a967b132cddef4c6889fb352e801e542b'}
+  - {seq: 3, filename: KR6d0100_003.yaml, hash: 'sha256:93eed4a2b07e16b6f8f360e2a93460d059149ba9f1d1043591054697d25b9134'}
+  markers:
+  - {seq: 3, role: markers, filename: assets/KR6d0100_003.markers.yaml, hash: 'sha256:b5c1b9baaee676b6d00080e5060568675135d48d80887f18806ddfd7f6c1ff61'}
+table_of_contents:
+- ref:
+    seq: 3
+    marker_id: KR6d0100_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 13896
+  label: 法華義記卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0100_T_003-mulu-1
+    span:
+    - body
+    - 322
+    - 322
+  label: 受記品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0100_T_003-mulu-2
+    span:
+    - body
+    - 371
+    - 371
+  label: 化城喻品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0100_T_003-mulu-3
+    span:
+    - body
+    - 3372
+    - 3372
+  label: 五百弟子受記品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0100_T_003-mulu-4
+    span:
+    - body
+    - 4518
+    - 4518
+  label: 授學無學人記品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0100_T_003-mulu-5
+    span:
+    - body
+    - 4747
+    - 4747
+  label: 法師品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0100_T_003-mulu-6
+    span:
+    - body
+    - 7417
+    - 7417
+  label: 見寶塔品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0100_T_003-mulu-7
+    span:
+    - body
+    - 8791
+    - 8791
+  label: 持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0100_T_003-mulu-8
+    span:
+    - body
+    - 9463
+    - 9463
+  label: 安樂行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0100_T_003-mulu-9
+    span:
+    - body
+    - 12274
+    - 12274
+  label: 從地踊出品
+  type: mulu
+  level: 1
+hash: sha256:e01c70c4caa87ea6f1324a3a00f1aa834599e74b687dac92c4c486cec851ca28
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

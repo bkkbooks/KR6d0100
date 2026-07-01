@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0100/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法華義記卷第三
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2748.xml
+    old_id: T85n2748
+hash: sha256:0fbd7c9612e086b99e145589ea00574a967b132cddef4c6889fb352e801e542b
