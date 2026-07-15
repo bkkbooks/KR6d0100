@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6d0100/v1
 canonical_location: https://kanripo.org/bkk/KR6d0100/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 法華義記卷第三
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6d0100_000.yaml, hash: 'sha256:0fbd7c9612e086b99e145589ea00574a967b132cddef4c6889fb352e801e542b'}
-  - {seq: 3, filename: KR6d0100_003.yaml, hash: 'sha256:c65ba1d88733f423647c62c7e23f1a9cf20ad9df659898f6c9f1ba0861a07612'}
+  - {seq: 3, filename: KR6d0100_003.yaml, hash: 'sha256:3b5d5ea846a4ce50784deb9606bff273032bfe334b1277f0eeae6a12e3c4261f'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6d0100_000.markers.yaml, hash: 'sha256:caca92a7e6c6cd3f7ef2960fe32d5f09462c656206f47e81324fd04f092d93a4'}
-  - {seq: 3, role: markers, filename: assets/KR6d0100_003.markers.yaml, hash: 'sha256:6908737ed3ebf2a2fa80040847b039b0930ce221b1877260e9bba94709b4dd56'}
+  - {seq: 3, role: markers, filename: assets/KR6d0100_003.markers.yaml, hash: 'sha256:3c5a6439100a51ed25e30e16f267fe0ea1b7390522950869edaf72840578e689'}
 table_of_contents:
 - ref:
     seq: 3
@@ -130,4 +130,7 @@ table_of_contents:
   label: 從地踊出品
   type: mulu
   level: 1
-hash: sha256:e146d732ac2cae10da439429358f72ada7ce7c22e7d29bf2c6b1346af8d807f2
+hash: sha256:bf0cd65f8e71901cf1b88821f579867a19c216168c624288f47431547eef54b5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
